@@ -2,6 +2,8 @@
 
 # Bot-Hosting.net
 
+A host designed for Discord bots. Available and online 24/7. Free Discord bot hosting with powerful machines. Easy to setup and launches instantly.
+
 **Free and premium Discord bot hosting, since 2021.**
 
 [Website](https://bot-hosting.net) · [Panel](https://bot-hosting.net/a) · [Status](https://status.bot-hosting.net) · [Discord](https://discord.gg/BXt8jYrJAd) · [Knowledge Base](https://bot-hosting.net/docs)
